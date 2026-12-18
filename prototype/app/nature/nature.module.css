@@ -650,3 +650,9 @@
  .page :is(.knowledgeScreens,.legacyFlow,.prototypeGrid,.contributionBody) figcaption{margin-top:7px}
  .page .contributionStory header{margin-bottom:20px}
 }
+
+/* Keep the two screens in each step closer together than adjacent steps. */
+@media (min-width: 1024px) {
+  .page .knowledgeScreens { column-gap: clamp(40px, 4.2vw, 64px); }
+  .page .knowledgeScreens > section { column-gap: 14px; }
+}

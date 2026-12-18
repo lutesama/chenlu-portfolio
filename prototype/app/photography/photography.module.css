@@ -13,7 +13,7 @@
 @media(max-width:700px){.series:nth-of-type(-n+2) .sequence{gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}.series:nth-of-type(-n+2) .imageRow figure,.series:nth-of-type(-n+2) .imageRow:nth-child(2) figure,.series:nth-of-type(-n+2) .imageRow:nth-child(2) figure:nth-child(3){grid-column:auto;grid-row:auto;margin:0}.series:nth-of-type(-n+2) .imageRow:first-child figure{grid-column:1/-1;grid-row:auto}.series:nth-of-type(2) .imageRow:first-child img{aspect-ratio:3/2}.series:first-of-type .imageRow:first-child img{aspect-ratio:auto}}
 @media(max-width:700px){.series:nth-of-type(-n+2) .imageRow:nth-child(2) figure:first-child,.series:nth-of-type(-n+2) .imageRow:nth-child(2) figure:nth-child(2){grid-row:auto;grid-column:auto}.series:nth-of-type(-n+2) .imageRow:first-child figure{grid-column:1/-1;grid-row:auto}}
 
-.page .series h2{font:400 clamp(22px,2.35vw,36px)/1.24 Helvetica,Arial,sans-serif;color:#242522}
+.page .series h2{font:400 clamp(22px,2.1vw,32px)/1.24 Georgia,"Songti SC",SimSun,serif;color:#242522}
 .essay{--space:clamp(8px,1.2vw,18px);margin-top:24px}
 .essay :is(.dance,.lagoon,.follow){display:grid;gap:var(--space)}
 .dance{grid-template-columns:1.85fr 1fr}

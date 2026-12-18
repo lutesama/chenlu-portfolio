@@ -17,18 +17,18 @@ export function PackagingStory({locale}:{locale:Locale}){
         {picture('/editorial-assets/dieline.webp','展开图、烫银与内衬设计','Dieline, silver foil and insert design')}
         <div className={s.plateKey}><span>{zh?'礼盒成品、内衬与杭州书展现场':'Gift box, interior and Hangzhou Book Fair'}</span><span>{zh?'展开图、烫银与内衬设计':'Dieline, silver foil and insert design'}</span></div>
       </div>
+      <p className={s.sales}>{zh?'礼盒已售出 100 多套':'Over 100 gift sets sold'}</p>
       <div className={s.deadline}><strong>{zh?'30 天':'30 days'}</strong><p>{zh?'出版社只给了我们 30 天。我设计了礼盒、内衬和配套物件，并与厂商协调打样和生产。图鉴的编著与物种资料由作者团队完成。':'Working to a 30-day deadline, I designed the box, inserts and accompanying objects, then coordinated sampling and production with the manufacturers. The authors wrote the guide and prepared the species material.'}</p></div>
     </section>
     <section>
       <h3>{zh?'02　配套物件':'02　Accompanying objects'}</h3>
       <div className={s.objectPlate}>
         <figure>{picture('/editorial-assets/hat.webp','刺绣渔夫帽','Embroidered bucket hat')}<figcaption>{zh?'刺绣渔夫帽':'Embroidered bucket hat'}</figcaption></figure>
-        <figure>{picture('/editorial-assets/cards-trim.webp','四季生态卡片','Four seasons')}<figcaption>{zh?'四季生态卡片':'Seasonal butterfly cards'}</figcaption></figure>
+        <figure>{picture('/editorial-assets/cards-trim.webp','蝴蝶生境卡片','Butterfly habitat cards')}<figcaption>{zh?'蝴蝶生境卡片':'Butterfly habitat cards'}</figcaption></figure>
         <figure>{picture('/editorial-assets/grip-cut.webp','手机气囊支架','Phone grip')}<figcaption>{zh?'手机气囊支架':'Phone grip'}</figcaption></figure>
         <figure>{picture('/editorial-assets/acrylic.webp','亚克力立牌效果图','Acrylic stand rendering')}<figcaption>{zh?'亚克力立牌效果图':'Acrylic stand rendering'}</figcaption></figure>
         <figure>{picture('/editorial-assets/bookplates.webp','藏书票','Bookplates')}<figcaption>{zh?'藏书票':'Bookplates'}</figcaption></figure>
       </div>
-      <p className={s.sales}>{zh?'售出 100+ 件':'100+ units purchased'}</p>
     </section>
   </ImageLightbox>
 }

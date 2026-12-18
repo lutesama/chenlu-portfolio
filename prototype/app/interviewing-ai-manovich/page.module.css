@@ -48,3 +48,9 @@
  .body .ai{margin-left:1em}
  .afterword{margin-inline:-20px;padding:24px 20px}
 }
+
+.afterword .body > p:last-child {
+  margin-top: 1.6em;
+  font: 400 clamp(18px, 1.35vw, 21px)/1.6 var(--serif);
+}
+.afterword .body > p:last-child:lang(zh) { line-height: 1.8; }

@@ -10,7 +10,7 @@ export const metadata = pageMetadata('/photography');
 
 const series = [
   {
-    "title": "01 · STREET MOMENTS — NEW YORK",
+    "title": "01 · Street Moments — New York",
     "portrait": false,
     "rows": [
       [
@@ -66,7 +66,7 @@ const series = [
     ]
   },
   {
-    "title": "02 · VENICE — MOMENTS FROM A WALK",
+    "title": "02 · Venice — Moments from a Walk",
     "portrait": false,
     "rows": [
       [
@@ -142,7 +142,7 @@ const series = [
     ]
   },
   {
-    "title": "03 · A CURATOR AT HOME",
+    "title": "03 · A Curator at Home",
     "portrait": true,
     "rows": [
       [
@@ -156,7 +156,7 @@ const series = [
     ]
   },
   {
-    "title": "04 · EDITORIAL STILLS — FRAGRANCE",
+    "title": "04 · Editorial Stills — Fragrance",
     "portrait": false,
     "rows": [
       [
@@ -182,7 +182,7 @@ const series = [
     ]
   },
   {
-    "title": "05 · FOOD & EVENTS — SELECTED WORKS",
+    "title": "05 · Food & Events — Selected Works",
     "portrait": false,
     "rows": [
       [

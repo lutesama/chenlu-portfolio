@@ -8,7 +8,7 @@ const pages: Record<string, [string, string, string, string]> = {
   '/knowledge-in-place': ['Knowledge in Place', '在地知识', 'Field reporting, historical routes and collaborative publishing.', '沿历史路线做田野报道，与作者和编辑合作出版。'],
   '/platforms-fandom-public-knowledge': ['Platforms, Fandom & Public Knowledge', '平台、粉丝文化与公共知识', 'A research-led public media project by Chen Lu.', '从解释报道、专家访谈与公众提问，到平台与注意力研究。'],
   '/shaonian':['Shaonian — Editorial Design','《少年》杂志与编辑设计','Editing comics, animation and character design for young readers.','为少年读者编辑动漫与角色设计专题。'],
-  '/aesop-cultural-collaborations': ['Aesop — Selected Commissions', 'Aesop 品牌合作', 'Commissioned Aesop brand projects shaped through editorial strategy, local cultural research, interviewing and writing.', '受 Aesop 委托，以编辑策划、本地文化研究、采访和写作完成品牌内容。'],
+  '/aesop-cultural-collaborations': ['Aesop', 'Aesop', 'Commissioned Aesop brand projects shaped through editorial strategy, local cultural research, interviewing and writing.', '受 Aesop 委托，以编辑策划、本地文化研究、采访和写作完成品牌内容。'],
   '/publications': ['Selected Writing', '精选文章', 'Selected writing on AI, platforms, place, art and technology.', '关于 AI、平台、地方、艺术与技术的精选文章。'],
   '/photography': ['Photography', '摄影', 'Photography across public space, place, portraiture, editorial still life and commissioned food and events.', '公共空间、旅行、人像、静物，以及餐饮与活动委托摄影。'],
   '/about': ['About', '关于', 'From digital media and museum studies to reporting, visual practice, and returning to technology through AI and product work.', '从数字媒体和博物馆学起步，做报道与视觉创作，如今借助 AI 尝试开发产品。'],
