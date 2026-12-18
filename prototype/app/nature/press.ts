@@ -1,0 +1,2 @@
+/** Verified original reporting. These stories concern Wenhao and the book, not Chen Lu personally. */
+export const press=[{media:'中国出版传媒商报',date:'2026-07-26',href:'https://www.cbbr.com.cn/contents/533/111130.html',title:{zh:'《中国蝴蝶生态大图鉴》新书分享会在第34届杭州书博会举行',en:'Living Butterflies of China at the 34th Hangzhou Book Fair'},note:{zh:'报道孙文浩的新书分享，以及图鉴的编纂与生态观察实践。',en:'A report on Wenhao Sun’s book presentation, the making of the field guide and ecological butterfly watching.'}}];

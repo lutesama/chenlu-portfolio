@@ -1,0 +1,50 @@
+.page{
+  --serif:Georgia,"Songti SC",SimSun,serif;
+  --rail:clamp(184px,21vw,240px);
+  background:#f6f7f6;color:#232b29;min-height:100vh;
+  font:17px/1.7 Helvetica,Arial,"PingFang SC",sans-serif;
+}
+.shell{width:min(calc(100% - 96px),1116px);margin:auto;padding:56px 0}
+.shell :is(h1,h2,p,blockquote){margin:0;text-wrap:pretty}
+.shell a{text-underline-offset:5px}
+.shell a:hover{color:#456455}
+.shell a:focus-visible{outline:2px solid #456455;outline-offset:5px}
+.meta,.voice,.contents span{font-size:13px;line-height:1.55;letter-spacing:.02em;color:#58645e}
+.hero h1{font:400 clamp(40px,4.85vw,64px)/1.12 Helvetica,Arial,sans-serif;letter-spacing:-.035em;margin:18px 0 30px}
+.intro,.chapter{display:grid;grid-template-columns:var(--rail) minmax(0,680px);gap:clamp(24px,3vw,42px)}
+.lead{font-size:20px;line-height:1.55}
+.contents{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:24px 0 52px;font-size:15px;line-height:1.45}
+.contents span{margin-right:12px}
+.chapter{padding-bottom:54px;scroll-margin-top:32px}
+.chapter h2{font:400 26px/1.25 var(--serif);letter-spacing:-.01em;margin-top:10px;text-wrap:balance}
+.body{min-width:0}
+.body:lang(zh){line-height:1.85;max-width:37em}
+.body>*+p{margin-top:1em}
+.body .question{font-weight:600;margin-top:28px}
+.body .voice{font-weight:600;margin:26px 0 7px;color:#46564d}
+.body .voice:first-child{margin-top:0}
+.body .ai{font:inherit;color:#434d49;margin-left:1.65em}
+.body .lev{font:400 20px/1.56 var(--serif);color:#345546;margin-top:8px}
+.body .lev:lang(zh){line-height:1.72}
+.body .download{margin-top:22px}
+.download a{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid #b3c0b9;padding:12px 0;font-size:14px}
+.download span{white-space:nowrap}
+.afterword{background:#eef1f0;margin-inline:-24px;padding:30px 24px}
+.shell footer{margin-top:32px;padding-top:16px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px}
+@media(max-width:900px){
+ .shell{width:calc(100% - 56px)}
+ .page{--rail:160px}
+ .chapter h2{font-size:23px}
+}
+@media(max-width:700px){
+ .page{font-size:16px}
+ .shell{width:calc(100% - 40px);padding:32px 0}
+ .hero h1{font-size:clamp(34px,9vw,40px);margin:16px 0 22px;text-wrap:balance}
+ .lead,.body .lev{font-size:18px}
+ .intro,.chapter{grid-template-columns:1fr;gap:14px}
+ .contents{grid-template-columns:1fr;gap:10px;margin:18px 0 36px}
+ .chapter{padding-bottom:38px}
+ .chapter h2{margin-top:6px}
+ .body .ai{margin-left:1em}
+ .afterword{margin-inline:-20px;padding:24px 20px}
+}

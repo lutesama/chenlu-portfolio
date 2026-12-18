@@ -1,0 +1,97 @@
+.paper{background:#f8f8f5;min-height:100vh;display:flow-root}
+.case{width:min(calc(100% - 96px),1116px);margin:0 auto 50px;font:17px/1.6 Helvetica,Arial,"PingFang SC",sans-serif;color:#232b29}
+.case :is(p,figure,h1,h2,h3,blockquote){margin:0}
+.case header{display:grid;gap:8px;padding:45px 0 24px}
+.case .intro{max-width:68%;margin:0 0 32px;text-wrap:pretty}
+.case h1{font:400 clamp(48px,5vw,72px)/1.1 Helvetica,Arial,sans-serif;letter-spacing:-.04em}
+.case section{display:grid;align-items:start;gap:32px 5%;border-top:1px solid #c8cfca;padding:54px 0}
+.case h2,.case blockquote{font:400 clamp(34px,3.6vw,52px)/1.08 Georgia,'Songti SC',serif;letter-spacing:-.025em;text-wrap:balance}
+.case h3{font-size:20px;line-height:1.4;font-weight:500}
+.case :is(small,cite,figcaption,header p,.credit){display:block;font:14px/1.5 Helvetica,Arial,sans-serif;color:#545d57}
+.case small{margin:12px 0 22px}
+.case :is(button,img){width:100%;display:block;height:auto}
+.case section :is(p,a,h3:not(:first-child)){margin-top:18px}
+.case :is(figcaption,cite){margin-top:8px}
+.case a{display:block;width:fit-content;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.case h2:lang(en){font-size:clamp(32px,3.36vw,48px)}
+.case .library{grid-template-columns:51.3% 40%;column-gap:8.7%}
+.library>div:first-child p{max-width: min(90%,30em);text-wrap:pretty}
+.library>div:last-child{padding-top:clamp(20px,4vw,62px)}
+.case .library>div:last-child button{width:64%;margin:30px 0 0 auto}
+
+.teachers{grid-template-columns:46% 49%}
+.balm{display:grid;grid-template-columns:1fr 37%;gap:6%;align-items:start}
+.case .balm p{margin:0}
+.case .teachers .selection{margin:30px 0 16px;font-size:15px}
+.books{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+/* The tallest cover sets the first row for all five figures. */
+.case .books{row-gap:0}
+.case .books figure{display:grid;grid-row:span 2;grid-template-rows:subgrid}
+.case .books button{display:grid;align-self:stretch;align-items:start}
+.case .books img{width:100%;height:auto}
+.case .books figcaption:lang(en){font-size:11px;text-wrap:balance}
+.case .books figcaption{font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+@media(max-width:960px){
+ .case{width:calc(100% - 56px);font-size:16px}
+ .case .teachers{grid-template-columns:1fr}
+ .case .balm{grid-template-columns:1fr 21.5%}
+ .case .books{max-width:530px}
+}
+@media(max-width:700px){
+ .case{width:calc(100% - 40px)}
+ .case header{padding:32px 0 20px}
+ .case .intro{max-width:100%}
+ .case section{grid-template-columns:1fr;padding:36px 0;gap:24px}
+ .case .library{grid-template-columns:1fr}
+ .library>div:first-child p{max-width:100%}
+ .library>div:last-child{padding:0}
+ .case .library>div:last-child button{width:62%;margin-top:22px}
+ .case .balm{grid-template-columns:1fr 28%}
+ .case .books{column-gap:6px}
+}
+@media(min-width:961px) and (max-width:1150px){
+ .case .books{column-gap:6px}
+ .case .books figcaption:lang(en){font-size:10.5px;letter-spacing:-.03em}
+}
+
+/* The main scene, quotation and biscuit share the last grid line. */
+.case .paw{
+ grid-template-columns:34% 27% 33%;
+ grid-template-areas:"scene pair copy" "scene pair biscuit" "scene quote biscuit";
+ gap:26px 3%;
+}
+.paw>div:first-child{grid-area:scene;align-self:end}
+.pawCopy{grid-area:copy}
+.pawLinks{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:16px}
+.case .pawLinks a{margin:0}
+.detail{grid-area:pair}
+.case .detail button:first-child{width:62%}
+.case .detail button+button{width:52%;margin:24px 0 0 30%}
+.excerpt{grid-area:quote;align-self:end}
+.case .excerpt blockquote{font-size:clamp(24px,2.05vw,29px);line-height:1.2}
+@media(min-width:701px){.excerpt blockquote span{display:inline-block}}
+
+.biscuit{grid-area:biscuit;width:44%;align-self:end}
+@media(max-width:960px){
+ .case .paw{
+  grid-template-columns:48% 23% 21%;
+  grid-template-areas:"scene pair pair" "copy pair pair" "copy quote quote" "copy biscuit biscuit";
+  gap:20px 4%;
+ }
+ .case .detail button:first-child{width:60%}
+ .case .detail button+button{width:51%;margin-left:29%}
+ .biscuit{width:45%;justify-self:start}
+ .paw>div:first-child,.excerpt{align-self:start}
+}
+@media(max-width:700px){
+ .case .paw{
+  grid-template-columns:57% 38%;
+  grid-template-areas:"scene scene" "copy copy" "pair pair" "quote biscuit";
+  gap:24px 5%;
+ }
+ .detail{display:grid;grid-template-columns:50% 46%;gap:4%;align-items:start}
+ .case .detail button:nth-child(n){width:100%;margin:0}
+ .case .detail button:nth-child(2){margin-top:14%}
+ .biscuit{width:100%;align-self:start}
+ .case .excerpt blockquote{font-size:22px}
+}
