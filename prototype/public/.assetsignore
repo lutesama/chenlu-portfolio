@@ -1,0 +1,9 @@
+# Internal provenance records are not public website assets.
+/project-assets/asset-sources.json
+/home-assets/portrait-source.json
+/about-assets/sources.json
+/publication-sources.json
+# Unused legacy videos exceed Workers' per-asset limit; current pages use verified embeds.
+/project-assets/nature-field-diary.mp4
+/project-assets/nature-field-production.mp4
+/project-assets/nature-video-sources.json
